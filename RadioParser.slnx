@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="RadioParser/Common.csproj" />
+  <Project Path="Terminal/Terminal.csproj" Id="eaab9b7a-3f85-4987-a193-57f030b040cd" />
 </Solution>
